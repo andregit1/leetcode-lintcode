@@ -46,14 +46,10 @@
 # Project
 .idea
 
-.vscode
-.vscode/settings.json
 LintCode/ac
 LintCode/ac.dSYM/*
 
-.vscode/launch.json
 LeetCode/ac
-.vscode/tasks.json
 LeetCode/ac.dSYM/*
 
 package.json
@@ -62,3 +58,5 @@ node_modules/*
 
 .DS_Store
 
+config.bat
+node_modules
